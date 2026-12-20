@@ -38,13 +38,13 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 | Berkas | Keterangan |
 | --- | --- |
 | [Ko7_laporantugasbesar.pdf](Ko7_laporantugasbesar) | Laporan akhir sesuai template Proyek SDGs Desa |
-| [Presentasi Solusi Before-After_Kelompok 7_Filnal (1).pdf](Presentasi Solusi Before-After_Kelompok 7_Filnal (1).pdf) | Slide presentasi akhir |
+| [Presentasi_Solusi_Before-After_Kelompok7_Filnal(1).pptx](Presentasi_Solusi_Before-After_Kelompok7_Filnal (1)) | Slide presentasi akhir |
 | [K07_margaagung_BAST.pdf](K07_margaagung_BAST.pdf) | Berita Acara Serah Terima |
 | [K07_buktiartikelmediamassa.pdf](K07_buktiartikelmediamassa.pdf) | Bukti submit artikel media massa |
 | [K07_buktiuploadartikelilmiah.pdf](K07_buktiuploadartikelilmiah.pdf) | Bukti submit artikel ilmiah |
-| [Surat Pernyataan Bersama - Kelompok 7.pdf](Surat Pernyataan Bersama - Kelompok 7.pdf) | Surat pernyataan bersama publikasi kegiatan di media massa |
+| [Surat_Pernyataan_Bersama-Kelompok7](Surat_Pernyataan_Bersama-Kelompok7) | Surat pernyataan bersama publikasi kegiatan di media massa |
 | [Dokumen_Penggunaan_AI_Kelompok_7_SIPRODES.pdf](Dokumen_Penggunaan_AI_Kelompok_7_SIPRODES.pdf) | Pengungkapan penggunaan kecerdasan buatan (AI) |
-| [Panduan Pengisian Website Desa Marga Agung.pdf](Panduan Pengisian Website Desa Marga Agung.pdf) | Panduan pengguna pengelolaan website untuk staf desa |
+| [Panduan_Pengisian_Website_Desa_Marga_Agung](Panduan_Pengisian_Website_Desa_Marga_Agung) | Panduan pengguna pengelolaan website untuk staf desa |
 | [K07_LogbookAnggota&Kelompok.pdf](K07_LogbookAnggota&Kelompok.pdf) | Logbook individu dan laporan progres kelompok |
 
 ## Keberlanjutan
