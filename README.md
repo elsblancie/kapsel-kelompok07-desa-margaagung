@@ -1,9 +1,9 @@
-# K01 Way Galih - Pengumpulan UAS dan Laporan Akhir Kapita Selekta
+# K07 Marga Agung - Pengumpulan UAS dan Laporan Akhir Kapita Selekta
 
 Proyek SDGs Desa: Sistem Informasi Profil Desa Berbasis Web
 untuk Meningkatkan Transparansi dan Akuntabilitas Publik
 
-Mata Kuliah Kapita Selekta (IF25-41031), Program Studi Teknik Informatika, Institut Teknologi Sumatera. Desa mitra: Desa Way Galih, Kecamatan Tanjung Bintang, Kabupaten Lampung Selatan. SDGs Desa Tujuan 16, indikator 16.10.2.[a].
+Mata Kuliah Kapita Selekta (IF25-41031), Program Studi Teknik Informatika, Institut Teknologi Sumatera. Desa mitra: Desa Marga Agung, Kecamatan Jati Agung, Kabupaten Lampung Selatan. SDGs Desa Tujuan 16, indikator 16.10.2.[a].
 
 ## Anggota Kelompok 01
 
@@ -45,7 +45,7 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 | [K07_buktiuploadartikelilmiah.pdf](K07_buktiuploadartikelilmiah.pdf) | Bukti submit artikel ilmiah |
 | [Surat Pernyataan Bersama - Kelompok 7.pdf](Surat Pernyataan Bersama - Kelompok 7.pdf) | Surat pernyataan bersama publikasi kegiatan di media massa |
 | [Dokumen_Penggunaan_AI_Kelompok_7_SIPRODES.pdf](Dokumen_Penggunaan_AI_Kelompok_7_SIPRODES.pdf) | Pengungkapan penggunaan kecerdasan buatan (AI) |
-| [Panduan Pengisian Website Desa Marga Agung.pdf](Panduan Pengisian Website Desa Marga Agung.pdf) | Panduan pengguna pengelolaan website untuk staf sekolah |
+| [Panduan Pengisian Website Desa Marga Agung.pdf](Panduan Pengisian Website Desa Marga Agung.pdf) | Panduan pengguna pengelolaan website untuk staf desa |
 | [K07_LogbookAnggota&Kelompok.pdf](K07_LogbookAnggota&Kelompok.pdf) | Logbook individu dan laporan progres kelompok |
 
 ## Keberlanjutan
