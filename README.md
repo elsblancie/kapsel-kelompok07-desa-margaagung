@@ -27,7 +27,6 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 | Folder lampiran | https://drive.google.com/drive/folders/19rorhrGbWXDk5GxjHeJxXJqD6Afx5E1p?usp=sharing |
 | Folder luaran kelompok | https://drive.google.com/drive/folders/1WVHCv0eousxuziqUvQameXv5oG32HF82?usp=drive_link |
 | Video logbook Rachman Hady | https://youtu.be/M2kC_IveKQo?si=IrHSrHlG5P-4WrvW |
-| Video logbook Reksa Ariel Saputra | https://youtu.be/LgKv7cF5l14 |
 | Video logbook M. Faathir | https://youtu.be/0zCTmoFUxEE |
 | Video logbook Angelica Putri | https://youtu.be/uWWW9kSu0t4?si=9xlfZ436MBVfJ_mA |
 | Video logbook Bayu Setiawan | https://youtu.be/i0xelIIuluM?si=DYSE-zveq4lhEq-Y |
