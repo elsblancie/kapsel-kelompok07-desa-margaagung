@@ -1,0 +1,15 @@
+node_modules/
+vendor/
+.env
+.env.*
+
+*.log
+.DS_Store
+Thumbs.db
+public/build/
+public/hot
+storage/*.key
+*.mp4
+.mov
+.mkv
+.avi
